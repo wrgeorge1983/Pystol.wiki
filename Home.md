@@ -3,7 +3,7 @@ All this is, at the moment, is a cache for notes about the code.
 
 The Experimental Futures branch was an attempt to leverage additional CPU Cores (previously unavailable) for better concurrency when polling devices.  
 
-particularly [_iactive.py:test_wb_switches](https://github.com/wrgeorge1983/Pystol/blob/experimental_futures/_iactive.py#L504-L587) and report_completion were modified to half-hazardly support the `multiprocessing` library `ThreadPool` class (the existing strategy), as well as `concurrent.futures.ThreadPoolExecutor` and `concurrent.futures.ProcessPoolExecutor`.
+particularly [_iactive.py:test_wb_switches](https://github.com/wrgeorge1983/Pystol/blob/57aeec91f709e907ea07c64e4d6540be687d5119/_iactive.py#L504-L587) and report_completion were modified to half-hazardly support the `multiprocessing` library `ThreadPool` class (the existing strategy), as well as `concurrent.futures.ThreadPoolExecutor` and `concurrent.futures.ProcessPoolExecutor`.
 
 `ThreadPoolExecutor` is a wash, as expected.  Performed slightly worse, but within the margin of error.  
 
